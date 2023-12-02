@@ -1,10 +1,8 @@
-Welcome to the Pub-Repo-Mis-8 wiki!
 **«به نام او»**
 
 
 ![](Aspose.Words.8b7bfdb2-b333-4087-82de-57861d6d8f7e.001.png)
-<p style="text-align: left;">
-**گزارش فاز اول پروژه سیستم‌های اطلاعاتی مدیریت**
+<p style="text-align: left;">**گزارش فاز اول پروژه سیستم‌های اطلاعاتی مدیریت**
 
 **امیرحسین رحیمی‌مقدم (۹۹۱۰۳۹۴۴)**
 
